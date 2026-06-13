@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kwin | Full Stack Developer & Computer Engineering Student</title>
+    <!-- SEO Optimization -->
+    <meta name="description" content="Portfolio of Kwin, a third-year Computer Engineering student at Khon Kaen University. Specialized in Full Stack Development, IoT, Embedded Systems, and AI-assisted development.">
+    <meta name="keywords" content="Kwin, Computer Engineering, Full Stack Developer, IoT, Embedded Systems, AI Development, Dysphagia, CTAR Device, Khon Kaen University, Portfolio">
+    <meta name="author" content="Kwin">
+    
+    <!-- Open Graph / Facebook -->
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Kwin | Full Stack Developer & Computer Engineering Student">
+    <meta property="og:description" content="Building real-world products with AI, Software, and IoT. Check out Kwin's featured projects like the CTAR Dysphagia Rehabilitation Device.">
+    <meta property="og:image" content="assets/ctar_device.png">
+
+    <!-- Twitter -->
+    <meta property="twitter:card" content="summary_large_image">
+    <meta property="twitter:title" content="Kwin | Full Stack Developer & Computer Engineering Student">
+    <meta property="twitter:description" content="Building real-world products with AI, Software, and IoT. Check out Kwin's featured projects like the CTAR Dysphagia Rehabilitation Device.">
+    <meta property="twitter:image" content="assets/ctar_device.png">
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="light-theme">
+    
+    <!-- Floating Background Elements -->
+    <div class="bg-glow bg-glow-1"></div>
+    <div class="bg-glow bg-glow-2"></div>
+    <div class="bg-glow bg-glow-3"></div>
+
+    <!-- Navigation Header -->
+    <header class="navbar">
+        <div class="navbar-container">
+            <a href="#" class="logo">
+                <span>KWIN</span><span class="dot">.</span>
+            </a>
+            
+            <nav class="nav-links">
+                <a href="#about" data-i18n="nav-about">About</a>
+                <a href="#featured" data-i18n="nav-featured">Featured</a>
+                <a href="#projects" data-i18n="nav-projects">Projects</a>
+                <a href="#experience" data-i18n="nav-experience">Experience</a>
+                <a href="#skills" data-i18n="nav-skills">Skills</a>
+                <a href="#contact" class="nav-cta" data-i18n="nav-contact">Contact</a>
+            </nav>
+
+            <div class="nav-controls">
+                <!-- Language Toggle Button -->
+                <button id="lang-toggle" class="control-btn lang-btn" aria-label="Toggle Language" title="Change Language">
+                    <span class="lang-text">TH</span>
+                </button>
+                
+                <!-- Theme Toggle Button -->
+                <button id="theme-toggle" class="control-btn theme-btn" aria-label="Toggle Theme" title="Toggle Theme">
+                    <!-- Sun Icon -->
+                    <svg class="sun-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <circle cx="12" cy="12" r="4"></circle>
+                        <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+                    </svg>
+                    <!-- Moon Icon -->
+                    <svg class="moon-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+                    </svg>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-toggle" class="control-btn mobile-menu-btn" aria-label="Toggle Menu">
+                    <svg class="menu-open-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="4" y1="12" x2="20" y2="12"></line>
+                        <line x1="4" y1="6" x2="20" y2="6"></line>
+                        <line x1="4" y1="18" x2="20" y2="18"></line>
+                    </svg>
+                    <svg class="menu-close-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <line x1="18" y1="6" x2="6" y2="18"></line>
+                        <line x1="6" y1="6" x2="18" y2="18"></line>
+                    </svg>
+                </button>
+            </div>
+        </div>
+
+        <!-- Mobile Navigation Overlay -->
+        <div id="mobile-nav" class="mobile-nav">
+            <nav class="mobile-nav-links">
+                <a href="#about" data-i18n="nav-about">About</a>
+                <a href="#featured" data-i18n="nav-featured">Featured</a>
+                <a href="#projects" data-i18n="nav-projects">Projects</a>
+                <a href="#experience" data-i18n="nav-experience">Experience</a>
+                <a href="#skills" data-i18n="nav-skills">Skills</a>
+                <a href="#contact" data-i18n="nav-contact">Contact</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Main Container -->
+    <main>
+        <!-- Hero Section -->
+        <section id="hero" class="hero-section">
+            <div class="hero-container container">
+                <div class="hero-badge reveal-item" data-i18n="hero-badge">Full Stack Developer & IoT Engineer</div>
+                <h1 class="hero-title reveal-item">
+                    <span class="hero-name">KWIN</span>
+                </h1>
+                <p class="hero-tagline reveal-item" data-i18n="hero-tagline">"Building real-world products with AI, Software, and IoT."</p>
+                <p class="hero-intro reveal-item" data-i18n="hero-intro">
+                    Currently a third-year Computer Engineering student at Khon Kaen University. Passionate about transforming ideas into working products through AI-assisted development, software engineering, and embedded systems.
+                </p>
+                <div class="hero-actions reveal-item">
+                    <a href="#featured" class="btn btn-primary" data-i18n="hero-btn-view">View Projects</a>
+                    <a href="https://github.com/K1WEE" target="_blank" rel="noopener" class="btn btn-secondary">
+                        <span>GitHub Profile</span>
+                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 16 16">
+                            <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                        </svg>
+                    </a>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse">
+                    <div class="wheel"></div>
+                </div>
+                <div class="arrow"></div>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="about-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <h2 class="section-title" data-i18n="about-title">About Me</h2>
+                    <p class="section-subtitle" data-i18n="about-subtitle">Who I am and what drives me</p>
+                </div>
+                
+                <div class="about-grid">
+                    <div class="about-story reveal-item">
+                        <h3 class="about-story-title" data-i18n="about-story-title">Bridging Code and Hardware</h3>
+                        <p data-i18n="about-p1">
+                            I am a third-year Computer Engineering student at Khon Kaen University with experience in hackathons, software development, IoT systems, and research projects.
+                        </p>
+                        <p data-i18n="about-p2">
+                            I enjoy turning ideas into working prototypes through rapid development and AI-assisted workflows. My interests span full-stack web development, embedded systems, and digital health technologies.
+                        </p>
+                        <p data-i18n="about-p3">
+                            I believe technology should solve real-world problems and create measurable impact.
+                        </p>
+                    </div>
+
+                    <div class="about-strengths reveal-item">
+                        <h3 class="strengths-title" data-i18n="strengths-title">Key Strengths</h3>
+                        <div class="strengths-grid">
+                            <div class="strength-card">
+                                <div class="strength-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"></polygon></svg>
+                                </div>
+                                <h4 data-i18n="strength-1-title">Rapid Prototyping</h4>
+                                <p data-i18n="strength-1-desc">Turning concepts into functional software/hardware mocks quickly.</p>
+                            </div>
+                            <div class="strength-card">
+                                <div class="strength-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"></path><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"></path></svg>
+                                </div>
+                                <h4 data-i18n="strength-2-title">Fast Learner</h4>
+                                <p data-i18n="strength-2-desc">Adapting and mastering new programming frameworks and hardware platforms rapidly.</p>
+                            </div>
+                            <div class="strength-card">
+                                <div class="strength-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path><circle cx="9" cy="7" r="4"></circle><path d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg>
+                                </div>
+                                <h4 data-i18n="strength-3-title">Teamwork & Comms</h4>
+                                <p data-i18n="strength-3-desc">Collaborating effectively in multi-disciplinary teams and hackathons.</p>
+                            </div>
+                            <div class="strength-card">
+                                <div class="strength-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"></circle><path d="m4.93 4.93 4.24 4.24"></path><path d="m14.83 9.17 4.24-4.24"></path><path d="m14.83 14.83 4.24 4.24"></path><path d="m9.17 14.83-4.24 4.24"></path><circle cx="12" cy="12" r="4"></circle></svg>
+                                </div>
+                                <h4 data-i18n="strength-4-title">Product-Oriented</h4>
+                                <p data-i18n="strength-4-desc">Building with user experience, business goals, and viability in mind.</p>
+                            </div>
+                            <div class="strength-card">
+                                <div class="strength-icon">
+                                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M6.34 17.66l-2.83 2.83M17.66 6.34l-2.83 2.83"></path></svg>
+                                </div>
+                                <h4 data-i18n="strength-5-title">AI-Assisted Workflows</h4>
+                                <p data-i18n="strength-5-desc">Leveraging LLMs and dev agents to boost coding speed and expand technical capability.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Project Section -->
+        <section id="featured" class="featured-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <div class="featured-badge" data-i18n="featured-tag">Featured Project</div>
+                    <h2 class="section-title" data-i18n="featured-title">CTAR Device</h2>
+                    <p class="section-subtitle" data-i18n="featured-subtitle">Research and Rehabilitation IoT Platform for Dysphagia patients</p>
+                </div>
+
+                <!-- Bento-style Highlight Card -->
+                <div class="featured-card bento-card reveal-item">
+                    <div class="featured-details">
+                        <div class="project-meta">
+                            <span class="project-tag tag-medical" data-i18n="ctar-category">Healthcare / IoT / Research</span>
+                        </div>
+                        <h3 class="featured-project-name">CTAR Device</h3>
+                        <p class="featured-project-desc" data-i18n="ctar-desc">
+                            A research and rehabilitation device developed in collaboration with the Department of Rehabilitation Medicine for dysphagia patients.
+                        </p>
+                        
+                        <ul class="featured-features">
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span data-i18n="ctar-f1">Chin Tuck Against Resistance (CTAR) therapy training</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span data-i18n="ctar-f2">High-precision sensor integration & biofeedback</span>
+                            </li>
+                            <li>
+                                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" class="check-icon"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                                <span data-i18n="ctar-f3">Calibration algorithms for custom pressure profiles</span>
+                            </li>
+                        </ul>
+
+                        <div class="featured-actions">
+                            <button id="open-ctar-modal" class="btn btn-primary" data-i18n="ctar-btn-details">Project Details</button>
+                            <a href="https://github.com/K1WEE" target="_blank" rel="noopener" class="btn btn-secondary btn-icon-only" title="GitHub Repository">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                                </svg>
+                            </a>
+                            <button class="btn btn-secondary btn-icon-only disabled-demo" title="Demo Unavailable (Research hardware required)" disabled>
+                                <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-play"><polygon points="5 3 19 12 5 21 5 3"></polygon></svg>
+                            </button>
+                        </div>
+                    </div>
+
+                    <div class="featured-gallery">
+                        <div class="gallery-primary-container">
+                            <img data-src="assets/ctar_device.png" alt="CTAR Physical Rehabilitation Device" class="gallery-main lazy-image">
+                            <div class="gallery-caption" data-i18n="ctar-img1-caption">CTAR Device Physical Prototype</div>
+                        </div>
+                        <div class="gallery-secondary-container">
+                            <img data-src="assets/ctar_app_ui.png" alt="CTAR Patient App Dashboard" class="gallery-sub lazy-image">
+                            <div class="gallery-caption" data-i18n="ctar-img2-caption">iPad Companion UI Application</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Dynamic Projects Section -->
+        <section id="projects" class="projects-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <h2 class="section-title" data-i18n="projects-title">Projects</h2>
+                    <p class="section-subtitle" data-i18n="projects-subtitle">Live repositories from GitHub & other product prototypes</p>
+                </div>
+
+                <!-- Dynamic Grid loaded by JS -->
+                <div id="github-projects-grid" class="projects-grid reveal-item">
+                    <div class="loading-state">
+                        <div class="spinner"></div>
+                        <p data-i18n="projects-loading">Loading projects from GitHub...</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <h2 class="section-title" data-i18n="exp-title">Experience</h2>
+                    <p class="section-subtitle" data-i18n="exp-subtitle">My professional training, hackathons, and research history</p>
+                </div>
+
+                <div class="experience-grid">
+                    <!-- Zercle Co. Intern -->
+                    <div class="experience-card bento-card reveal-item">
+                        <div class="exp-badge" data-i18n="exp-zercle-date">June - October 2025 (Expected)</div>
+                        <div class="exp-meta">
+                            <h3 class="exp-company">Zercle Co.</h3>
+                            <p class="exp-role" data-i18n="exp-zercle-role">Software Engineering Intern</p>
+                        </div>
+                        <p class="exp-desc" data-i18n="exp-zercle-desc">
+                            Gained hands-on experience in full-stack development, API integration, and system optimization in a professional agile environment.
+                        </p>
+                        <div class="exp-tags">
+                            <span class="skill-chip">Next.js</span>
+                            <span class="skill-chip">NestJS</span>
+                            <span class="skill-chip">PostgreSQL</span>
+                            <span class="skill-chip">REST APIs</span>
+                        </div>
+                    </div>
+
+                    <!-- Hackathons -->
+                    <div class="experience-card bento-card reveal-item">
+                        <div class="exp-badge" data-i18n="exp-hackathons-badge">Competitive Hackathons</div>
+                        <div class="exp-meta">
+                            <h3 class="exp-company" data-i18n="exp-hackathons-title">Hackathon Experience</h3>
+                            <p class="exp-role" data-i18n="exp-hackathons-role">Rapid Prototyping & Competitor</p>
+                        </div>
+                        <p class="exp-desc" data-i18n="exp-hackathons-desc">
+                            Participated and built solutions in high-intensity competitions: Jump Thailand (Smart City & IoT), Cyber Warrior Hackathon 2025 (Cybersecurity & Networks), and AIEI Hackathon (AI & Healthcare).
+                        </p>
+                        <div class="exp-timeline-list">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <strong>Jump Thailand</strong> — <span class="text-secondary" data-i18n="hack-jump">Smart City & IoT Innovations</span>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <strong>Cyber Warrior 2025</strong> — <span class="text-secondary" data-i18n="hack-cyber">Defensive & Offensive Security Operations</span>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <strong>AIEI Hackathon</strong> — <span class="text-secondary" data-i18n="hack-aiei">Clinical NLP & Health Diagnostics AI</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Research Project -->
+                    <div class="experience-card bento-card reveal-item">
+                        <div class="exp-badge" data-i18n="exp-research-badge">Cooperative Research</div>
+                        <div class="exp-meta">
+                            <h3 class="exp-company" data-i18n="exp-research-title">Research Project</h3>
+                            <p class="exp-role" data-i18n="exp-research-role">CTAR Dysphagia Rehabilitation Device</p>
+                        </div>
+                        <p class="exp-desc" data-i18n="exp-research-desc">
+                            Collaboratively designed the sensor acquisition module, real-time Bluetooth telemetry protocol, and rehabilitation gamification portal for patients with chewing/swallowing difficulties.
+                        </p>
+                        <div class="exp-tags">
+                            <span class="skill-chip">ESP32 / BLE</span>
+                            <span class="skill-chip">Analog-Digital Sensors</span>
+                            <span class="skill-chip">Calibration Algorithms</span>
+                            <span class="skill-chip">Node.js</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills-section section-padding">
+            <div class="container">
+                <div class="section-header reveal-item">
+                    <h2 class="section-title" data-i18n="skills-title">Skills</h2>
+                    <p class="section-subtitle" data-i18n="skills-subtitle">Technical stack, development environments, and hardware platforms</p>
+                </div>
+
+                <div class="skills-grid reveal-item">
+                    <!-- Frontend -->
+                    <div class="skills-category-card">
+                        <h3 class="category-title" data-i18n="skill-cat-frontend">Frontend</h3>
+                        <div class="chips-container">
+                            <span class="skill-chip font-bold">Angular</span>
+                            <span class="skill-chip font-bold">Next.js</span>
+                            <span class="skill-chip">Django (HTML templates)</span>
+                            <span class="skill-chip">Vanilla JS</span>
+                            <span class="skill-chip">CSS / Sass</span>
+                        </div>
+                    </div>
+
+                    <!-- Backend -->
+                    <div class="skills-category-card">
+                        <h3 class="category-title" data-i18n="skill-cat-backend">Backend</h3>
+                        <div class="chips-container">
+                            <span class="skill-chip font-bold">NestJS</span>
+                            <span class="skill-chip font-bold">Node.js</span>
+                            <span class="skill-chip">RESTful APIs</span>
+                            <span class="skill-chip">GraphQL</span>
+                            <span class="skill-chip">Express.js</span>
+                        </div>
+                    </div>
+
+                    <!-- Database -->
+                    <div class="skills-category-card">
+                        <h3 class="category-title" data-i18n="skill-cat-db">Database</h3>
+                        <div class="chips-container">
+                            <span class="skill-chip font-bold">Supabase</span>
+                            <span class="skill-chip font-bold">PostgreSQL</span>
+                            <span class="skill-chip">SQLite</span>
+                            <span class="skill-chip">MongoDB</span>
+                            <span class="skill-chip">Redis</span>
+                        </div>
+                    </div>
+
+                    <!-- Hardware & IoT -->
+                    <div class="skills-category-card">
+                        <h3 class="category-title" data-i18n="skill-cat-hardware">Hardware & IoT</h3>
+                        <div class="chips-container">
+                            <span class="skill-chip font-bold">Arduino</span>
+                            <span class="skill-chip font-bold">ESP32</span>
+                            <span class="skill-chip">Raspberry Pi</span>
+                            <span class="skill-chip">Micro:bit</span>
+                            <span class="skill-chip">I2C / SPI / BLE protocols</span>
+                        </div>
+                    </div>
+
+                    <!-- AI Tools -->
+                    <div class="skills-category-card">
+                        <h3 class="category-title" data-i18n="skill-cat-ai">AI Tools & Workflows</h3>
+                        <div class="chips-container">
+                            <span class="skill-chip font-bold">ChatGPT</span>
+                            <span class="skill-chip font-bold">Claude (Anthropic)</span>
+                            <span class="skill-chip font-bold">Gemini (Google)</span>
+                            <span class="skill-chip">Qwen</span>
+                            <span class="skill-chip">Cursor / Copilot</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Philosophy Section -->
+        <section id="philosophy" class="philosophy-section section-padding">
+            <div class="container">
+                <div class="philosophy-wrapper bento-card reveal-item">
+                    <div class="quote-mark">“</div>
+                    <div class="philosophy-content">
+                        <p class="philosophy-quote" data-i18n="phil-quote">
+                            "Technology should be built quickly, validated early, and improved continuously."
+                        </p>
+                        
+                        <div class="philosophy-core-grid">
+                            <div class="core-item">
+                                <h4 data-i18n="phil-c1-title">Vibe Coding</h4>
+                                <p data-i18n="phil-c1-desc">Focusing on high-level architecture and logic flows, utilizing AI to execute boilerplate code rapidly.</p>
+                            </div>
+                            <div class="core-item">
+                                <h4 data-i18n="phil-c2-title">Rapid Prototyping</h4>
+                                <p data-i18n="phil-c2-desc">Building functional MVPs in hours, getting real-world feedback immediately rather than over-analyzing.</p>
+                            </div>
+                            <div class="core-item">
+                                <h4 data-i18n="phil-c3-title">Bias for Action</h4>
+                                <p data-i18n="phil-c3-desc">Solving real-world physical and digital pain points before code gets stagnant or over-architected.</p>
+                            </div>
+                            <div class="core-item">
+                                <h4 data-i18n="phil-c4-title">AI Collaboration</h4>
+                                <p data-i18n="phil-c4-desc">Treating AI LLMs as senior advisors, co-designers, and code synthesis partners.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact-section section-padding">
+            <div class="container">
+                <div class="contact-wrapper bento-card reveal-item">
+                    <div class="contact-info">
+                        <h2 data-i18n="contact-title">Let's build something real.</h2>
+                        <p data-i18n="contact-subtitle">Whether you're looking for full-stack system implementation, medical IoT development, or AI workflows, let's connect.</p>
+                    </div>
+
+                    <div class="contact-links">
+                        <a href="mailto:kawin.k@kkumail.com" class="contact-link-card">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-mail"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
+                            </div>
+                            <div class="contact-label">
+                                <span>Email</span>
+                                <strong>kawin.k@kkumail.com</strong>
+                            </div>
+                        </a>
+                        
+                        <a href="https://github.com/K1WEE" target="_blank" rel="noopener" class="contact-link-card">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 16 16">
+                                    <path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.012 8.012 0 0 0 16 8c0-4.42-3.58-8-8-8z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-label">
+                                <span>GitHub</span>
+                                <strong>github.com/K1WEE</strong>
+                            </div>
+                        </a>
+
+                        <a href="https://linkedin.com/in/kawin-k" target="_blank" rel="noopener" class="contact-link-card">
+                            <div class="contact-icon">
+                                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather feather-linkedin"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+                            </div>
+                            <div class="contact-label">
+                                <span>LinkedIn</span>
+                                <strong>LinkedIn Profile</strong>
+                            </div>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container footer-container">
+            <p class="copyright">© 2026 Kwin. All rights reserved.</p>
+            <p class="tagline" data-i18n="footer-built">Designed with Apple-aesthetics and built using AI-assisted engineering.</p>
+        </div>
+    </footer>
+
+    <!-- CTAR Project Detail Modal -->
+    <div id="ctar-modal" class="modal-overlay" aria-hidden="true" role="dialog">
+        <div class="modal-card">
+            <button class="modal-close" aria-label="Close Modal">
+                <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>
+            </button>
+            <div class="modal-body">
+                <div class="modal-header">
+                    <span class="project-tag tag-medical" data-i18n="ctar-modal-badge">Rehabilitation Science & IoT</span>
+                    <h3 class="modal-title">CTAR Device</h3>
+                    <p class="modal-subtitle" data-i18n="ctar-modal-sub">Chin Tuck Against Resistance (CTAR) Biofeedback System</p>
+                </div>
+                
+                <div class="modal-gallery">
+                    <div class="modal-img-wrapper">
+                        <img src="assets/ctar_device.png" alt="CTAR Device prototype details" class="modal-img">
+                    </div>
+                    <div class="modal-img-wrapper">
+                        <img src="assets/ctar_app_ui.png" alt="CTAR Application details" class="modal-img">
+                    </div>
+                </div>
+
+                <div class="modal-info-grid">
+                    <div class="modal-text">
+                        <h4 data-i18n="modal-h-project">Project Overview</h4>
+                        <p data-i18n="modal-p-overview">
+                            Dysphagia (difficulty swallowing) is common in elderly populations and post-stroke patients. Chin Tuck Against Resistance (CTAR) is a proven physical therapy exercise that targets suprahyoid muscles. This project developed a modern digital health system to measure patient chin compression force and guide them through structured rehab regimens.
+                        </p>
+                        <p data-i18n="modal-p-coop">
+                            Developed in coordination with the <strong>Department of Rehabilitation Medicine</strong> at the Faculty of Medicine, Khon Kaen University. The device allows clinicians to calibrate target compression profiles for specific patients and log historical compliance metrics.
+                        </p>
+                        
+                        <h4 data-i18n="modal-h-specs">Technical Implementation</h4>
+                        <ul class="modal-specs">
+                            <li><strong data-i18n="modal-spec-hw">Hardware:</strong> ESP32 Microcontroller, customized pressure transducer sensor, high-precision operational amplifiers, and BLE telemetry circuit.</li>
+                            <li><strong data-i18n="modal-spec-fw">Firmware:</strong> C++ / Arduino with RTOS tasks to read pressure sensors at 100Hz, filter noise (Savitzky-Golay / Moving Average), and broadcast data packets via Bluetooth Low Energy.</li>
+                            <li><strong data-i18n="modal-spec-sw">Software:</strong> HTML5, CSS Grid, and Vanilla Javascript dashboard connected via Web Bluetooth API for zero-install client visualization. Node.js backend with PostgreSQL database for clinician reports.</li>
+                        </ul>
+                    </div>
+
+                    <div class="modal-metadata">
+                        <div class="meta-item">
+                            <span class="meta-label" data-i18n="modal-meta-client">Collaboration Partner</span>
+                            <span class="meta-value" data-i18n="modal-meta-client-val">Department of Rehabilitation Medicine, KKU</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label" data-i18n="modal-meta-role">My Role</span>
+                            <span class="meta-value" data-i18n="modal-meta-role-val">Embedded Firmware, Web Bluetooth Integration & Frontend Dashboard</span>
+                        </div>
+                        <div class="meta-item">
+                            <span class="meta-label" data-i18n="modal-meta-tech">Key Tech Stack</span>
+                            <div class="meta-tags">
+                                <span class="tag-chip">ESP32</span>
+                                <span class="tag-chip">BLE</span>
+                                <span class="tag-chip">Web Bluetooth</span>
+                                <span class="tag-chip">JavaScript</span>
+                                <span class="tag-chip">SVG Charts</span>
+                            </div>
+                        </div>
+                        
+                        <div class="modal-meta-actions">
+                            <a href="https://github.com/K1WEE" target="_blank" rel="noopener" class="btn btn-primary btn-full-width" data-i18n="modal-btn-git">View Source Code</a>
+                            <span class="demo-notice" data-i18n="modal-demo-notice">* Requires Bluetooth-enabled hardware simulator to run live demo.</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Script file -->
+    <script src="app.js"></script>
+</body>
+</html>
